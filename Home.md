@@ -1,0 +1,30 @@
+**DLM Configuration Kit**
+
+This kit contains basic set of dynamic filter rules which are recommended to be used for reviewing the Dynamic Links. This kit is a starter kit and it is not self-sufficient. The approach is to capture generic patterns over a period of time and share the standard patterns as input to product team. This will help us reduce the number of DLMs in turn reduce the complexity involved in the process. 
+
+**In what situation should you install this extension?**
+
+DLM Validation is one of the important and time-consuming tasks in the process of application analysis through CAST AIP. This extension should be used when you have huge number of dynamic links in your application. 
+
+**What this extension Contains**
+
+This extension contains %.dlm.xml files with rules for standard patterns identified over a period.
+
+**How does it connect/Operate?**
+
+This is a User Community Extension. Download the extension. You will find the %.dlm.xml file which need to be added in CMS Production Common tab. Once included, you need to re-run the analysis.
+Note: You can first test the patterns for your application and then configure it in CMS.
+
+**CAST AIP compatibility**
+
+This extension is compatible with:
+CAST AIP 8.1.x and above
+
+**Dependencies with other extensions**
+
+This extension does not have any dependency on any other extension
+
+**Enhancement**
+
+The first release of this extension is focused mostly on Java and Database. As and when we encounter more generic patterns for more technologies, we will have new releases coming in.
+Please feel free to share any generic pattern you think should be part of this extension and any other feedback you feel will make it extension better.
