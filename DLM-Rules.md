@@ -18,7 +18,7 @@ Note: You can first test the patterns for your application and then configure it
 **CAST AIP compatibility**
 
 This extension is compatible with:
-CAST AIP 8.1.x and above
+CAST AIP 8.3.x and above
 
 **Dependencies with other extensions**
 
