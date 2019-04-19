@@ -12,7 +12,7 @@ This extension contains %.dlm.xml files with rules for standard patterns identif
 
 **How does it connect/Operate?**
 
-This is a User Community Extension. Download the extension. You will find the %.dlm.xml file which need to be added in CMS Production Common tab. Once included, you need to re-run the analysis.
+This is a User Community Extension which contains the dlm.xml file.Download the extension but do not install this extension using server manager. You will find the %.dlm.xml file which need to be added in CMS Production Common tab. Once included, you need to re-run the analysis.
 Note: You can first test the patterns for your application and then configure it in CMS.
 
 **CAST AIP compatibility**
