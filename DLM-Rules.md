@@ -7,7 +7,7 @@ The extension is published under GNU LGPL v3 open source license
 - [Introduction](#introduction)
 - [In what situation should you install this extension?](#situation)
 - [CAST AIP versions compatibility](#AIPcompatibility)
-- [DLM Configuration kit instructions](#Configuration)
+- [Configuration instructions](#Configuration)
 - [Operation instructions](#Operation) 
    - [What this extension Contains](#Contains)
    - [How does it connect/Operate?](#Operate)
@@ -17,6 +17,9 @@ The extension is published under GNU LGPL v3 open source license
 - [Release Notes](#RN)
 - [Version](#VR)
 
+<a name="introduction"></a>
+## Introduction
+This kit contains basic set of dynamic filter rules which are recommended to be used for reviewing the Dynamic Links. This kit is a starter kit and it is not self-sufficient. The approach is to capture generic patterns over a period of time and share the standard patterns as input to product team. This will help us reduce the number of DLMs in turn reduce the complexity involved in the process. 
 
 <a name="situation"></a>
 ##  In what situation should you Use this extension?
@@ -28,9 +31,9 @@ This extension is compatible with:
 CAST AIP 8.3.x and above
 
 <a name="Configuration"></a>
-## DLM Configuration kit instructions
-This kit contains basic set of dynamic filter rules which are recommended to be used for reviewing the Dynamic Links. This kit is a starter kit and it is not self-sufficient. The approach is to capture generic patterns over a period of time and share the standard patterns as input to product team. This will help us reduce the number of DLMs in turn reduce the complexity involved in the process. 
-
+## Configuration instructions
+Extension should be downloaded as per standard documentation mentioned here but do not install this extension using server manager
+https://doc.castsoftware.com/display/EXTEND/Extending+CAST+AIP
 
 <a name="Operation"></a>
 ## Operation instructions
