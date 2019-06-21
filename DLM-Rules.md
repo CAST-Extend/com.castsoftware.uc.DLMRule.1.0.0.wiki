@@ -62,6 +62,8 @@ Please feel free to share any generic pattern you think should be part of this e
 <a name="VR"></a>
 ## Versions
 Version 1.0.0
+Version 1.0.1
+Version 1.0.2(Updated rules in files)
 
 <a name="RN"></a>
 ##  Release Notes
